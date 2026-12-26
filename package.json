@@ -108,20 +108,20 @@
     "prettier": "^3.10.3",
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
-    "react-component-instance": "^0.0.204",
-    "react-component-snapshot": "^0.0.276",
+    "react-component-instance": "^0.0.205",
+    "react-component-snapshot": "^0.0.277",
     "react-dom": "^19.3.1",
     "react-router": "^8.5.5",
     "remove-files-webpack-plugin": "^1.5.0",
     "sass": "^2.3.0",
     "sass-loader": "^17.2.0",
-    "shinkansen-rails": "1.1.219",
+    "shinkansen-rails": "1.1.220",
     "storybook": "^11.1.0",
     "stylelint": "17.16.0",
     "stylelint-config-recommended-scss": "17.0.1",
     "stylelint-scss": "7.3.0",
-    "webpack": "^5.114.3",
-    "webpack-cli": "^7.3.4"
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   },
   "peerDependencies": {
     "shinkansen-rails": "1.1.x"
